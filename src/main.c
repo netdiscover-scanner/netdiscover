@@ -356,8 +356,9 @@ int main(int argc, char **argv)
          _data_unique.print_simple_header();
 
    } else {
-      int retsys = system("clear");
-      if (retsys == -1){ printf("clear system call failed"); }
+      /* Clear screen using ANSI escape sequences */
+      printf("\033[2J\033[1;1H");
+      fflush(stdout);
       pthread_create(&screen, NULL, screen_refresh, (void *)NULL);
       pthread_create(&keys, NULL, keys_thread, (void *)NULL);
    }
