@@ -112,6 +112,11 @@ void *start_sniffer(void *args)
 void process_packet(u_char *args, struct pcap_pkthdr* pkthdr,
                     const u_char* packet)
 {
+   /* Discard truncated ARP packets. */
+   if (pkthdr->caplen < 42) {
+      return;
+   }
+
    struct p_header *new_header;
    new_header = (struct p_header *) malloc (sizeof(struct p_header));
 
