@@ -114,7 +114,8 @@ void reply_print_line()
 /* Add new data to the registry list */
 void reply_add_registry(struct data_registry *registry)
 {
-   int i = 0;
+   int is_duplicate = 0;
+   unsigned int packet_length = registry->header->length;
 
    _data_unique.add_registry(registry);
 
@@ -132,34 +133,33 @@ void reply_add_registry(struct data_registry *registry)
       tmp_registry = first_reply;
 
       /* Check for dupe packets */
-      while ( tmp_registry != NULL && i != 1 ) {
+      while ( tmp_registry != NULL && !is_duplicate ) {
 
          if ( ( strcmp(tmp_registry->sip, registry->sip) == 0 ) &&
             ( memcmp(tmp_registry->header->smac, registry->header->smac, 6) == 0 ) ) {
 
             tmp_registry->count++;
             tmp_registry->header->length += registry->header->length;
-
-            i = 1;
+            is_duplicate = 1;
          }
 
          tmp_registry = tmp_registry->next;
       }
 
-      /* Add it if isnt dupe */
-      if ( i != 1 ) {
-
+      /* Add new unique host to list */
+      if ( !is_duplicate ) {
          reply_count.hosts++;
          search_mac(registry);
 
          last_reply->next = registry;
          last_reply = registry;
+      } else {
+         free(registry);
       }
    }
 
    reply_count.pakets++;
-   reply_count.length += registry->header->length;
-
+   reply_count.length += packet_length;
 }
 
 
