@@ -45,7 +45,7 @@ struct data_registry *current_unique;
 struct data_counter unique_count;
 
 /* Screen printing buffers */
-char line[300], tline[300];
+extern char line[300], tline[300];
 extern char blank[];
 
 

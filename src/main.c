@@ -61,6 +61,10 @@ void *parsable_screen_refresh(void *arg);
 void scan_range(char *disp, char *sip);
 void usage(char *commando);
 
+char *current_network;
+int parsable_output, continue_listening;
+pthread_mutex_t *data_access;
+
 
 /* Last octect of ips scaned in fast mode */
 /* Add new addr if needed here */

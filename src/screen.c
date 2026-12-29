@@ -54,6 +54,7 @@ int scroll;
 int smode, oldmode;
 char line[300], tline[300];
 char blank[] = " ";
+struct winsize win_sz;
 
 
 /* Inits lists with null pointers, sighandlers, etc */

@@ -51,7 +51,7 @@ extern "C"
 
 
    /* Shitty globals */
-   char errbuf[PCAP_ERRBUF_SIZE];
+   extern char errbuf[PCAP_ERRBUF_SIZE];
 
    /* Threads data structure */
    struct t_data {

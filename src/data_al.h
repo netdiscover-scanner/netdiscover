@@ -36,7 +36,7 @@ extern "C"
 {
 #endif
 
-pthread_mutex_t *data_access;
+extern pthread_mutex_t *data_access;
 
 
 /* Holds each data type total counters */

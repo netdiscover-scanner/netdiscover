@@ -1,3 +1,8 @@
+Netdiscover (unreleased)
+   * Fixed build with -fno-common (default since GCC 10) by declaring shared
+     globals as extern in headers and defining them once. Dropped the
+     -fcommon workaround.
+
 Netdiscover 0.21 - 14 Aug 2025
    * update-oui-database.sh:
      - Using mtime to define DATA2 to update-oui-database.sh reproducible.
