@@ -8,8 +8,8 @@ SYNOPSIS
 DESCRIPTION
   netdiscover is an active/passive ARP reconnaissance tool, initially developed
   to gain information about wireless networks without DHCP servers in wardriving
-  scenarios. It can also be used on switched networks. Built on top of libnet
-  and libpcap, it can passively detect online hosts or search for them by
+  scenarios. It can also be used on switched networks. Built on top of
+  libpcap, it can passively detect online hosts or search for them by
   sending ARP requests.
 
   Furthermore, it can be used to inspect your network's ARP traffic, or find

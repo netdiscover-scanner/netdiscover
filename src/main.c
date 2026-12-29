@@ -338,7 +338,7 @@ int main(int argc, char **argv)
       }
    }
 
-   /* Init libnet, data layers and screen */
+   /* Init packet injection, data layers and screen */
    inject_init(datos.interface);
    _data_reply.init();
    _data_request.init();

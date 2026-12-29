@@ -22,7 +22,6 @@ use of pcap_open_live() with pcap_loop(), any suggestions for fix are welcome.
 ## Requirements
 
  - libpcap
- - libnet > 1.1.2
 
 
 ## Build

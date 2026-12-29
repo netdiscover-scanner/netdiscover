@@ -11,8 +11,8 @@ License: GPL
 Group: Networking/Other
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
 BuildArch: i586
-BuildRequires: libpcap0-devel libnet2-devel
-Requires: libpcap0 libnet2
+BuildRequires: libpcap0-devel
+Requires: libpcap0
 URL: http://nixgeneration.com/~jaime/netdiscover/
 
 %description
@@ -20,7 +20,7 @@ Netdiscover is an active/passive address reconnaissance tool, mainly developed
 for those wireless networks without dhcp server, when you are wardriving. It
 can be also used on hub/switched networks.
 
-Built on top of libnet and libpcap, it can passively detect online hosts, or
+Built on top of libpcap, it can passively detect online hosts, or
 search for them, by actively sending arp requests, it can also be used to
 inspect your network arp traffic, and find network addresses using auto scan
 mode, which will scan for common local networks.
