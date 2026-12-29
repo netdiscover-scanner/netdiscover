@@ -44,7 +44,7 @@ struct data_registry *request_current;
 struct data_counter request_count;
 
 /* Screen printing buffers */
-char line[300], tline[300];
+extern char line[300], tline[300];
 extern char blank[];
 
 

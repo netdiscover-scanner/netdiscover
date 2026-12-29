@@ -50,9 +50,9 @@ extern "C"
 #define KNOWN_COLOR "\33[1m%s\33[0m\n"
 
 /* Ohh no, more globals */
-struct winsize win_sz;
-char *current_network;
-int parsable_output, continue_listening;
+extern struct winsize win_sz;
+extern char *current_network;
+extern int parsable_output, continue_listening;
 
 
 /* Screen functions */

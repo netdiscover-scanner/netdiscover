@@ -74,6 +74,7 @@
 pcap_t *inject;
 unsigned char smac[] = { 0xCA, 0xFE, 0xCA, 0xFE, 0xCA, 0xFE };
 struct p_header *temp_header;
+char errbuf[PCAP_ERRBUF_SIZE];
 
 
 /* Start Sniffing on given iface */
